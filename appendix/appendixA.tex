@@ -1,0 +1,21 @@
+\chapter*{Appendix A}
+\addcontentsline{toc}{chapter}{Appendix A} 
+
+This appendix provides supplementary materials, including code snippets, tables, and figures that support the main report.
+
+Here is an example of a Python snippet for code generation:
+
+\begin{verbatim}
+import openai
+
+def generate_code(prompt: str) -> str:
+    response = openai.Completion.create(
+        engine="text-davinci-003",
+        prompt=prompt,
+        max_tokens=150
+    )
+    return response.choices[0].text.strip()
+
+code_snippet = generate_code("Write a Python function to calculate Fibonacci numbers.")
+print(code_snippet)
+\end{verbatim}

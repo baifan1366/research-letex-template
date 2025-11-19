@@ -1,0 +1,129 @@
+\documentclass[a4paper,12pt]{report}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{mathpazo}        
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{geometry}
+\usepackage{array}
+\usepackage{ragged2e}
+\usepackage{setspace}
+\usepackage{hyperref}
+\usepackage{fancyhdr}
+\usepackage{float}         
+\usepackage{titlesec}
+
+\geometry{a4paper, margin=1in}
+
+\titleformat{\chapter}[display]
+  {\normalfont\huge\bfseries}  
+  {\chaptertitlename\ \thechapter} 
+  {0pt}                        
+  {\Huge}                       
+
+\titlespacing*{\chapter}{0pt}{0pt}{20pt} 
+
+\fancypagestyle{classic}{
+    \fancyhf{}
+    \fancyhead[L]{\small\textbf{AI for Code Generation \& Completion}}
+    \fancyfoot[C]{\thepage}   
+    \renewcommand{\headrulewidth}{0.4pt}
+    \renewcommand{\footrulewidth}{0.4pt}
+}
+
+\setlength{\headheight}{14pt}
+\setstretch{1.2}  
+\justifying        
+\sloppy           
+
+\makeatletter
+\let\ps@plain\ps@classic
+\makeatother
+
+\let\cleardoublepage\clearpage
+
+\begin{document}
+
+% ---------------------------
+% Title Page
+% ---------------------------
+\begin{titlepage}
+    \centering
+    \vspace*{1.5cm}
+
+    {\Large\scshape Multimedia University}\par
+    \vspace{1cm}
+
+    \includegraphics[width=0.33\textwidth]{mmu_logo.png}
+    \vspace{1.5cm}
+
+    {\Huge\bfseries AI for Code Generation \& Completion\par}
+    \vspace{0.8cm}
+    \rule{0.65\textwidth}{1pt}
+    \vspace{0.8cm}
+
+    {\large CPT6123 Research Methodology in Computer Science\par}
+    {\large \textbf{Assignment 1}\par}
+
+    \vspace{2cm}
+
+    \setlength{\fboxsep}{14pt}
+    \setlength{\fboxrule}{0.6pt}
+    \fbox{%
+        \begin{minipage}{0.75\textwidth}
+            \centering
+            \large\bfseries Group 3 \par
+            \vspace{6pt}
+            \normalsize Tutorial Section: TT1L \\
+            Lecturer: Goh Hui Ngo
+        \end{minipage}
+    }
+
+    \vspace{2cm}
+
+    \begin{minipage}{0.62\textwidth}
+        \centering
+        \setlength{\extrarowheight}{4pt}
+        \begin{tabular}{@{}p{0.55\linewidth} p{0.35\linewidth}@{}}
+            \toprule
+            \textbf{Name} & \textbf{Student ID} \\
+            \midrule
+            Kong Wen Khang & 253UC2557A \\
+            Chong Wei Xuan & 253UC2557B \\
+            Tan Sim Po     & 253UC2557C \\
+            Law Yong Soon  & 253UC256V5 \\
+            \bottomrule
+        \end{tabular}
+    \end{minipage}
+
+    \vfill
+\end{titlepage}
+\thispagestyle{empty}
+
+\pagestyle{classic} 
+
+\include{chapters/08-abstract}
+
+\tableofcontents
+\listoffigures
+\listoftables
+\clearpage
+
+\include{chapters/01-introduction}
+\include{chapters/02-research_methodology}
+\include{chapters/03-ai_code_generation}
+\include{chapters/04-selected-paper}
+\include{chapters/05-comparative_analysis}
+\include{chapters/06-critical_discussion}
+\include{chapters/07-conclusion}
+
+\include{appendix/appendixA}
+\include{appendix/appendixB}
+\include{appendix/appendixC}
+
+\bibliographystyle{plain}
+\bibliography{references}
+
+\end{document}
